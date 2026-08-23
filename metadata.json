@@ -1,0 +1,8 @@
+{
+  "name": "Remix RiseNation - Youth Habit \u0026 Routine Tracker",
+  "description": "Youth Habit \u0026 Routine Tracker converting distraction into daily discipline, marks-based focus scoring, and squad consistency.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
